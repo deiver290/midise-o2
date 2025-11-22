@@ -1,0 +1,22 @@
+{
+  "name": "mii-proyecto",
+  "version": "1.0.0",
+  "description": "ejercicios parcial diseño web",
+  "main": "index.js",
+  "scripts": {
+"start": "node app.js",
+    "ejercicio1": "node ejercicio-01.js",
+    "ejercicio2": "node ejercicio-02.js",
+    "ejercicio3": "node ejercicio-03.js",
+    "ejercicio4": "node ejercicio-04.js",
+    "ejercicio5": "node ejercicio-05.js",
+    "ejercicio6": "node ejercicio-06.js",
+    "ejercicio7": "node ejercicio-07.js",
+    "ejercicio8": "node ejercicio-08.js",
+    "ejercicio9": "node ejercicio-09.js",
+    "ejercicio10": "node ejercicio-10.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
